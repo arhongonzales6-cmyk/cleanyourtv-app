@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cyt_tv_good_morning">Buenos días</string>
+    <string name="cyt_tv_good_afternoon">Buenas tardes</string>
+    <string name="cyt_tv_good_evening">Buenas noches</string>
+    <string name="cyt_tv_good_night">Buenas noches</string>
+    <string name="cyt_tv_am">AM</string>
+    <string name="cyt_tv_pm">PM</string>
+    <string name="cyt_tv_inputs">Entradas</string>
+    <string name="cyt_tv_wifi">Wi-Fi del hogar</string>
+    <string name="cyt_tv_settings">Configuración</string>
+</resources>
