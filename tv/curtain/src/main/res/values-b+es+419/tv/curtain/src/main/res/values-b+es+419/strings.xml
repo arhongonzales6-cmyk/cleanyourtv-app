@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Clean Your TV</string>
+    <string name="caption">Clean Your TV</string>
     <string name="hint">Mantén la TV encendida. Tu teléfono muestra los detalles.</string>
     <string name="chip">Punto de restauración</string>
     <string name="all_clean">Todo limpio.</string>
