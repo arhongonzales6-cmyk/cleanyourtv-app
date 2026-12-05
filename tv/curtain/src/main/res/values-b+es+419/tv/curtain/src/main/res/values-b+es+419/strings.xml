@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hint">Mantén la TV encendida. Tu teléfono muestra los detalles.</string>
+    <string name="chip">Punto de restauración</string>
+    <string name="all_clean">Todo limpio.</string>
+
+    <string name="stage_scan">Guardando un punto de restauración...</string>
+    <string name="stage_restore_saved">Punto de restauración guardado</string>
+    <string name="stage_off">Desactivando cosas: %1$d de %2$d...</string>
+    <string name="stage_off_group">%1$s: %2$d de %3$d...</string>
+    <string name="stage_group_done">%1$d desactivadas</string>
+    <string name="stage_group_done_group">%1$s desactivadas (%2$d)</string>
+    <string name="stage_install">Instalando la nueva pantalla de inicio</string>
+    <string name="stage_installed">Nueva pantalla de inicio instalada</string>
+    <string name="stage_finale">Cambiando la pantalla de inicio</string>
+
+    <string name="group_adverts">Anuncios</string>
+    <string name="group_tracking">Rastreo</string>
+    <string name="group_nobody">Apps que nadie pidió</string>
+    <string name="group_brand">Extras de %1$s</string>
+    <string name="group_brand_unknown">Extras del fabricante</string>
+    <string name="group_shop">Tienda y modo demo</string>
+    <string name="group_other">Otras apps</string>
+</resources>
