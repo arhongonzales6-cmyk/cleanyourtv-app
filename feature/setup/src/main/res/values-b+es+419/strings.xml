@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">Atrás</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Listo</string>
+    <string name="action_undo">Deshacer</string>
+
+    <string name="gate_title">Confirma que eres tú</string>
+    <string name="gate_subtitle">Antes de cambiar algo en {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">No pudimos confirmar que eres tú, así que no se cambió nada.</string>
+
+    <string name="notify_channel_name">Configurando una TV</string>
+    <string name="notify_channel_description">Muestra el progreso mientras el teléfono hace cambios en tu TV y te avisa cuándo mirar la TV.</string>
+    <string name="notify_progress" formatted="false">Configurando {tv}, {percent}%</string>
+    <string name="notify_look">Mira la TV. Toca para responder.</string>
+    <string name="notify_rationale">Te avisaremos con una vibración cuando sea hora de mirar la TV. Permite las notificaciones para que funcione con el teléfono en tu bolsillo.</string>
+    <string name="notify_rationale_allow">Permitir notificaciones</string>
+    <string name="notify_rationale_skip">Ahora no</string>
+
+    <string name="probing_line">Leyendo lo que hay en la TV...</string>
+    <string name="probing_progress_cd">Leyendo lo que hay en la TV</string>
+
+    <string name="stop_probe_failed_title">No pudimos leer lo que hay en la TV</string>
+    <string name="stop_probe_failed_body">La TV dejó de responder mientras la leíamos. No se cambió nada. Revisa que siga encendida y vuelve a intentarlo.</string>
+    <string name="stop_probe_failed_primary">Intentar de nuevo</string>
+    <string name="stop_probe_failed_secondary">Atrás</string>
+    <string name="stop_probe_failed_tertiary">Mostrar detalles</string>
+    <string name="stop_plan_refused_title">No pudimos hacer un plan seguro para esta TV</string>
+    <string name="stop_plan_refused_body">La TV respondió, pero lo que encontramos en ella no encaja con un plan que sepamos que es seguro, así que nos detuvimos antes de hacer algo. No se cambió nada. Reportar un problema nos envía el motivo para que podamos arreglarlo.</string>
+
+    <string name="found_title">{count, plural, =0 {Nada que desactivar. ¿Quieres la nueva pantalla de inicio?} one {Encontramos una cosa para desactivar} other {Encontramos # cosas para desactivar}}</string>
+    <string name="found_headline">{count, plural, =0 {Nada que desactivar. ¿Quieres la nueva pantalla de inicio?} one {cosa para desactivar} other {cosas para desactivar}}</string>
+    <string name="found_overline">Encontramos</string>
+    <string name="found_zero_body">Esta TV ya está ordenada.</string>
+    <string name="found_title_zero_kept">Nada que desactivar</string>
+    <string name="found_zero_kept_body">Esta TV ya está ordenada y conserva su propia pantalla de inicio, así que no hay nada que hacer.</string>
+    <string name="found_zero_kept_unknown_body">No estábamos seguros de nada en esta TV y conserva su propia pantalla de inicio, así que todavía no hay nada que hacer. Hacemos una lista a partir de reportes como el tuyo y publicaremos en tu issue cuando haya una para probar.</string>
+    <string name="found_switch_home">Cambiar la pantalla de inicio</string>
+    <string name="found_group_ads">Anuncios y filas patrocinadas</string>
+    <string name="found_group_tracking">Rastreo y analíticas</string>
+    <string name="found_group_nobody">Apps que nadie pidió</string>
+    <string name="found_group_brand">Extras de {brand}</string>
+    <string name="found_group_shop">Tienda y modo demo</string>
+    <string name="found_group_needed">Necesario para la nueva pantalla de inicio</string>
+    <string name="found_group_count_cd">{group}: {count, plural, one {# cosa} other {# cosas}}</string>
+    <string name="found_see_list">Ver la lista</string>
+    <string name="found_keep_intro">Conservamos todo lo que usas:</string>
+    <string name="found_keep_paragraph">Conservamos todo lo que usas: {apps}, {fixed}.</string>
+    <string name="found_keep_paragraph_no_apps">Conservamos todo lo que usas: {fixed}.</string>
+    <string name="found_keep_fixed">TV en vivo y HDMI, el control remoto, el teclado, Chromecast, el asistente de voz y las actualizaciones de software</string>
+    <string name="found_keep_fixed_fire">TV en vivo y HDMI, el control remoto, el teclado, el asistente de voz y las actualizaciones de software</string>
+    <string name="found_home_row">Pantalla de inicio: {dock}</string>
+    <string name="found_home_row_rows">Pantalla de inicio: {dock}, más {count, plural, one {# app} other {# apps}} debajo</string>
+    <string name="found_home_row_cd">Dock de la pantalla de inicio: {dock}</string>
+    <string name="found_home_change">Cambiar</string>
+    <string name="found_home_row_empty">Tu nueva pantalla de inicio</string>
+    <string name="found_safety">Primero se guarda un punto de restauración, así que todo se puede volver a poner.</string>
+    <string name="found_make_clean">Hacer la limpieza</string>
+    <string name="found_customise">Personalizar</string>
+    <string name="found_replaces_launcher">Reemplaza la app de pantalla de inicio que ya está en esta TV. Su aspecto, el orden de las apps, los ajustes y las respuestas de las tarjetas empiezan desde cero.</string>
+    <string name="found_tcl_remote_keys">En Google TV de TCL, los botones de Configuración (engranaje), Netflix y YouTube del control remoto dejan de funcionar con la nueva pantalla de inicio. Para recuperarlos, elige Usar la pantalla de inicio propia de la TV en la página Pantalla de inicio.</string>
+    <string name="found_google_tv_settings_key">En Google TV, el botón de Configuración (engranaje) del control remoto abre el panel de ajustes propio de Google TV (que en muchas TV también tiene los ajustes de imagen y sonido de la entrada que estás viendo). Con la nueva pantalla de inicio puede dejar de funcionar. Para recuperarlo, elige Usar la pantalla de inicio propia de la TV en la página Pantalla de inicio.</string>
+    <string name="found_no_lock">Este teléfono no tiene bloqueo de pantalla, así que no podemos confirmar que eres tú.</string>
+    <string name="found_unknown_title">{count, plural, =0 {No encontramos nada de lo que estemos seguros} one {Encontramos una cosa de la que estamos seguros} other {Encontramos # cosas de las que estamos seguros}}</string>
+    <string name="found_unknown_headline">{count, plural, =0 {No encontramos nada de lo que estemos seguros} one {cosa de la que estamos seguros} other {cosas de las que estamos seguros}}</string>
+    <string name="found_unknown_body">No conocíamos esta TV exacta, así que vamos con cuidado. Se podrá desactivar más cuando tengamos una lista para esta TV. Ayudar a agregar esta TV crea una.</string>
+    <string name="found_help_add_tv">Ayudar a agregar esta TV</string>
+    <string name="found_report_sent">Enviaste el reporte de esta TV el {date}. Publicaremos en tu issue cuando haya novedades. Puedes enviarlo de nuevo.</string>
+
+    <string name="kept_outcome">La TV conserva su propia pantalla de inicio.</string>
+    <string name="helper_outcome">El botón Inicio abre la nueva pantalla de inicio.</string>
+    <string name="helper_outcome_body">La propia de la TV sigue activa, así que la transmisión sigue funcionando.</string>
+    <string name="kept_outcome_short">Pantalla de inicio: la propia de la TV</string>
+    <string name="kept_why">¿Por qué?</string>
+    <string name="kept_why_title">Por qué la TV conserva su propia pantalla de inicio</string>
+    <string name="kept_what_changes_title">Qué lo cambiaría</string>
+    <string name="kept_tv_list">Ver qué TV reciben la nueva pantalla de inicio</string>
+    <string name="kept_clean_up_note">Igualmente desactivamos los anuncios, el rastreo y las apps que corren en segundo plano. Los anuncios que dibuja la propia pantalla de inicio de la TV se quedan con ella.</string>
+
+    <string name="kept_reason_tv_refuses">Las TV {brand} solo permiten su propia pantalla de inicio.</string>
+    <string name="kept_reason_fire_tv">Fire TV solo permite su propia pantalla de inicio.</string>
+    <string name="kept_reason_old_android">La nueva pantalla de inicio necesita Android 8 o posterior.</string>
+    <string name="kept_reason_unknown_home">No conocemos la pantalla de inicio de esta TV lo bastante bien como para cambiarla con seguridad.</string>
+    <string name="kept_reason_wizard_wifi">Su asistente de configuración guarda el Wi-Fi y para cambiar hace falta desactivar el asistente.</string>
+    <string name="kept_reason_wizard_wifi_unknown">No pudimos comprobar quién guardó su Wi-Fi.</string>
+    <string name="kept_reason_casting">Cambiar haría que la transmisión desde teléfonos se detenga después de cada reinicio.</string>
+    <string name="kept_reason_boot_loop">Cambiar puede impedir que las TV de esta familia arranquen.</string>
+    <string name="kept_reason_remote_buttons">Los botones de apps del control remoto solo funcionan con la propia pantalla de inicio de la TV.</string>
+    <string name="kept_reason_wizard_stays_on">Su asistente de configuración se quedaría activo, y eso puede bloquear la TV.</string>
+    <string name="kept_reason_home_changed">Su pantalla de inicio ya fue cambiada, así que la dejamos como está.</string>
+    <string name="kept_reason_other_home">Ya hay otra app de pantalla de inicio configurada en ella.</string>
+    <string name="kept_reason_vendor_home">Un servicio del sistema también responde al botón Inicio.</string>
+    <string name="kept_reason_patchwall_feeds">PatchWall está activado mientras Mi TV+ está desactivado. Desactiva PatchWall para obtener la nueva.</string>
+    <string name="kept_reason_none">El cambio no es posible en esta TV por ahora.</string>
+
+    <string name="found_home_tv_refuses">Las TV {brand} solo permiten su propia pantalla de inicio y la nueva no se puede instalar. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_fire_tv">Fire TV solo permite su propia pantalla de inicio y la nueva no se puede instalar. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_old_android">La nueva pantalla de inicio necesita Android 8 o posterior, y esta TV tiene una versión anterior. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_changed">La pantalla de inicio de esta TV ya fue cambiada, por otra app o por un cambio anterior, y no deshacemos una decisión así. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_unknown_stock">No conocemos la propia pantalla de inicio de esta TV lo bastante bien como para cambiarla con seguridad. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_wizard_wifi">El Wi-Fi de esta TV fue guardado por su asistente de configuración. La nueva pantalla de inicio necesita el asistente desactivado, lo que haría olvidar el Wi-Fi, y si el asistente se deja activo la TV puede bloquearse. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_wizard_wifi_unlisted">El Wi-Fi de esta TV fue guardado por su asistente de configuración y todavía no conocemos esta TV lo bastante bien como para desactivar el asistente con seguridad. Con el asistente activo, una nueva pantalla de inicio puede bloquear la TV. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_wizard_wifi_unknown">No pudimos comprobar quién guardó el Wi-Fi de esta TV. La nueva pantalla de inicio necesita el asistente de configuración desactivado, lo que podría hacer olvidar el Wi-Fi, y si el asistente se deja activo la TV puede bloquearse. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_casting">En este dispositivo de Google la nueva pantalla de inicio necesita el asistente de configuración desactivado, y sin él la transmisión desde teléfonos deja de funcionar después de cada reinicio. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_boot_loop">En esta familia de TV el asistente de configuración vuelve en cada reinicio, y con la propia pantalla de inicio de la TV desactivada eso puede impedir que la TV arranque. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_remote_buttons">En esta TV los botones de apps del control remoto (Netflix, YouTube, Prime Video y YouTube Music) solo funcionan a través de su propia pantalla de inicio. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_vendor_home">En esta TV un servicio del sistema también responde al botón Inicio. Una TV así falló al arrancar después de cambiar su pantalla de inicio. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_patchwall_feeds">Aquí PatchWall está activado mientras Mi TV+ o su contenido web está desactivado. Una TV así falló al arrancar después de cambiar su pantalla de inicio. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_other_home">Hay otra app de pantalla de inicio configurada en esta TV y no desactivamos apps que no conocemos. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_wizard_stays_on">No conocemos esta TV lo bastante bien como para desactivar su asistente de configuración, y con el asistente activo y la propia pantalla de inicio de la TV desactivada, la TV puede bloquearse. Por eso esta TV conserva su propia pantalla de inicio.</string>
+    <string name="found_home_none">El cambio de pantalla de inicio no es posible en esta TV tal como está ahora. Por eso esta TV conserva su propia pantalla de inicio.</string>
+
+    <string name="kept_next_wifi">Para cambiar esto, olvida todas las redes Wi-Fi guardadas en la TV y luego conéctala de nuevo a la tuya. Un cable por sí solo no lo cambia. Después ejecuta la configuración de nuevo.</string>
+    <string name="kept_next_wifi_unknown">Ejecutar la configuración de nuevo lo comprueba una vez más.</string>
+    <string name="kept_next_home_changed">Si quieres la nueva pantalla de inicio, vuelve a poner la propia pantalla de inicio de la TV como Inicio en los ajustes de la TV y luego ejecuta la configuración de nuevo.</string>
+    <string name="kept_next_other_home">Para usar la nueva, quita esa app y ejecuta la configuración de nuevo. O cuéntanoslo con Reportar un problema.</string>
+    <string name="kept_next_patchwall_feeds">Para obtener la nueva, desactiva PatchWall en Anuncios y filas patrocinadas dentro de Personalizar.</string>
+    <string name="kept_next_list">Lo que cambiaría esto es una lista hecha para esta TV. Ayudar a agregar esta TV nos envía su reporte; hacemos la lista a partir de reportes como el tuyo y publicamos en tu issue cuando haya una para probar.</string>
+    <string name="kept_next_nothing">Esto viene de la propia TV, así que ninguna actualización de esta app lo cambia. La limpieza es todo lo que recibe.</string>
+
+    <string name="customise_title">Personalizar</string>
+    <string name="customise_live">{total, plural, other {{off} de # desactivadas}}</string>
+    <string name="customise_nothing_deleted">No se elimina nada; \"desactivada\" significa en reposo.</string>
+    <string name="customise_show_fewer">Mostrar menos</string>
+    <string name="customise_group_voice">Asistente de voz</string>
+    <string name="customise_group_cast">Chromecast</string>
+    <string name="customise_group_updates">Actualizaciones de software</string>
+    <string name="customise_group_streaming">Apps de streaming que no usas</string>
+    <string name="customise_group_brand_features">Funciones de {brand}</string>
+    <string name="customise_updates_note">Se mantiene activado para que la TV siga recibiendo correcciones de seguridad. Desactivarlo también detiene los avisos de actualización.</string>
+    <string name="customise_wizard_name">Asistente de configuración</string>
+    <string name="customise_wizard_off">Se desactiva como parte del cambio de pantalla de inicio. Se vuelve a activar si deshaces.</string>
+    <string name="customise_own_home_off">La propia pantalla de inicio de la TV. Se desactiva solo después de que la nueva funcione.</string>
+    <string name="customise_switch_part">Parte del cambio de pantalla de inicio; vuelve si se deshace el cambio.</string>
+    <string name="customise_wizard_kept">Se queda activado. Esta TV conserva su propia pantalla de inicio y su asistente de configuración se queda con ella.</string>
+    <string name="customise_wizard_helper">Se queda activado. El ayudante del botón Inicio funciona con la propia pantalla de inicio de la TV y su asistente de configuración.</string>
+    <string name="customise_own_home_helper">La propia pantalla de inicio de la TV. Se queda activada y el botón Inicio abre la nueva.</string>
+    <string name="customise_own_home_kept">La propia pantalla de inicio de la TV. Se queda, porque esta TV la conserva.</string>
+    <string name="customise_protected_title">Conservamos estos</string>
+    <string name="customise_protected_pill">Protegido</string>
+    <string name="customise_protected_why_title">Por qué conservamos esto</string>
+    <string name="customise_group_home">Pantalla de inicio</string>
+    <string name="customise_dock_row">Dock: {names}</string>
+    <string name="customise_dock_row_rows">Dock: {names}, más {count, plural, one {# app} other {# apps}} en {rows, plural, one {la fila} other {las filas}} de abajo</string>
+    <string name="customise_dock_row_empty">Dock</string>
+    <string name="customise_look_row">Apariencia: {theme}</string>
+    <string name="customise_look_photo">{style} con tu foto</string>
+    <string name="customise_look_picture">{style} con {picture}</string>
+    <string name="customise_look_row_count">Apariencia: {theme}, {count, plural, one {# app por fila} other {# apps por fila}}</string>
+    <string name="look_photo_after">Todavía no se envía nada. Se enviará a la TV cuando toques Hacer la limpieza.</string>
+    <string name="customise_group_tv">En la TV</string>
+    <string name="customise_show_on_tv">Mostrar el progreso en la TV</string>
+    <string name="customise_show_on_tv_note">La TV muestra cada paso mientras trabajamos</string>
+    <string name="customise_group_afterwards">Después</string>
+    <string name="customise_keep_debugging">Mantener la depuración activada</string>
+    <string name="customise_keep_debugging_warning">Otras personas en tu Wi-Fi podrían pedir conectarse</string>
+    <string name="customise_group_commands">Mostrar comandos</string>
+    <string name="customise_commands_intro">Todos los comandos que ejecutaríamos, en orden.</string>
+    <string name="customise_copy_commands">Copiar como comandos</string>
+    <string name="customise_commands_copied">Copiado</string>
+    <string name="customise_snackbar_kept">{name} se conservará.</string>
+    <string name="customise_snackbar_off">{name} se desactivará.</string>
+    <string name="customise_snackbar_off_home_back">{name} se desactivará. La nueva pantalla de inicio vuelve a estar en el plan.</string>
+    <string name="customise_snackbar_kept_home_own">{name} se conservará. La TV conserva su propia pantalla de inicio.</string>
+
+    <string name="theme_default">Predeterminado</string>
+    <string name="theme_aurora">Aurora</string>
+    <string name="theme_six_columns">Seis columnas</string>
+    <string name="theme_card_cd">{name}. {description}</string>
+    <string name="theme_card_selected_cd">{name}, seleccionado. {description}</string>
+
+    <string name="dock_title">Tu dock</string>
+    <string name="dock_body">Hasta {count, spellout} a lo largo de la parte inferior. Arrastra una app por sus puntos para cambiar el orden.</string>
+
+    <string name="working_title">Haciendo la limpieza</string>
+    <string name="working_step_restore_active">Guardando un punto de restauración...</string>
+    <string name="working_step_restore_done">Punto de restauración guardado</string>
+    <string name="working_group_ads">Anuncios</string>
+    <string name="working_group_tracking">Rastreo</string>
+    <string name="working_group_nobody">Apps que nadie pidió</string>
+    <string name="working_group_brand">Extras de {brand}</string>
+    <string name="working_group_shop">Tienda y modo demo</string>
+    <string name="working_step_group_active">{total, plural, other {{group}: {done} de #...}}</string>
+    <string name="working_step_group_done">{count, plural, other {{group} desactivadas (#)}}</string>
+    <string name="working_step_install_active">Instalando la nueva pantalla de inicio</string>
+    <string name="working_step_install_done">Nueva pantalla de inicio instalada</string>
+    <string name="working_step_replace_active">Reemplazando la app de pantalla de inicio</string>
+    <string name="working_step_replace_done">App de pantalla de inicio reemplazada</string>
+    <string name="working_step_home_active">Cambiando Inicio</string>
+    <string name="working_step_home_done">Inicio cambiado</string>
+    <string name="working_step_done_cd">{step}, listo</string>
+    <string name="working_thumbnail_caption">En vivo desde la TV</string>
+    <string name="working_thumbnail_cd">En vivo desde la TV</string>
+    <string name="working_keep_on">Mantén la TV encendida. Puedes dejar el teléfono; vibrará cuando sea hora de mirar la TV.</string>
+    <string name="working_keep_on_no_check">Mantén la TV encendida. Puedes dejar el teléfono; vibrará cuando termine.</string>
+    <string name="working_stop">Detener y deshacer</string>
+    <string name="working_putting_back">Devolviendo la propia pantalla de inicio de la TV...</string>
+    <string name="working_stopping">Deteniendo y deshaciendo lo que hicimos...</string>
+
+    <string name="check_overline">Mira la TV</string>
+    <string name="check_title">¿Lo ves?</string>
+    <string name="check_thumbnail_cd">{count, plural, =0 {La TV muestra la nueva pantalla de inicio con el dock vacío} one {La TV muestra la nueva pantalla de inicio con una app en el dock} other {La TV muestra la nueva pantalla de inicio con # apps en el dock}}</string>
+    <string name="check_dock_sentence">La nueva pantalla de inicio, con {dock} en la parte inferior.</string>
+    <string name="check_dock_sentence_empty">La nueva pantalla de inicio.</string>
+    <string name="check_press_home">Presiona solo Inicio en el control remoto, una vez. No abras nada más en la TV.</string>
+    <string name="check_live_ok">Inicio abre la pantalla nueva</string>
+    <string name="check_live_pending_cd">Aún sin comprobar</string>
+    <string name="check_live_done_cd">Comprobado</string>
+    <string name="check_countdown_text">Si no sabemos de ti, devolvemos por nuestra cuenta la propia pantalla de inicio de la TV. No hay de qué preocuparse.</string>
+    <string name="check_thumbnail_note">Si no puedes ver la TV, la imagen de arriba es lo que muestra ahora mismo.</string>
+    <string name="check_no_thumbnail_note">No pudimos obtener una imagen; por favor mira la TV.</string>
+    <string name="check_yes">Sí, lo veo</string>
+    <string name="check_no">No, devuélvelo</string>
+
+    <string name="stop_show_details">Mostrar detalles</string>
+    <string name="stop_report">Reportar un problema</string>
+    <string name="stop_home_wait_hint">Dale unos segundos.</string>
+    <string name="stop_home_setupwraith_title">La propia pantalla de inicio de la TV ha vuelto</string>
+    <string name="stop_home_setupwraith_secondary">Conservar la propia pantalla de inicio de la TV</string>
+    <string name="stop_home_setupwraith_wifi_body">El Wi-Fi de tu TV fue guardado por su asistente de configuración, así que desactivar el asistente lo haría olvidar. Para probar el cambio, primero olvida todas las redes Wi-Fi guardadas en la TV y conéctala de nuevo a la tuya. Un cable por sí solo no cambia esto.</string>
+    <string name="stop_home_setupwraith_wifi_secondary">Ya lo hice, intenta de nuevo</string>
+    <string name="stop_home_setupwraith_wifi_unknown_body">No pudimos comprobar quién guardó el Wi-Fi de esta TV, así que dejamos activado su asistente de configuración para proteger el Wi-Fi.</string>
+    <string name="stop_home_other_launcher_title">La propia pantalla de inicio de la TV ha vuelto</string>
+    <string name="stop_home_other_launcher_body">Otra app de pantalla de inicio, {launcher}, está a cargo de Inicio. No desactivamos apps que no conocemos. Elige cuál quieres.</string>
+    <string name="stop_home_other_launcher_primary">Usar la nueva pantalla de inicio</string>
+    <string name="stop_home_other_launcher_secondary">Conservar {launcher}</string>
+    <string name="stop_home_settings_open_body">Había una página de Configuración abierta en la TV durante la comprobación, así que devolvimos la propia pantalla de inicio de la TV por seguridad. No le pasa nada a tu TV. Inténtalo de nuevo y esta vez presiona solo Inicio en el control remoto.</string>
+    <string name="stop_home_low_storage_body">La TV casi no tiene espacio ({free, plural, other {# MB}} libres), así que no se pudo instalar la nueva pantalla de inicio. La propia pantalla de inicio de la TV se queda y todo lo demás que hicimos se conserva. Libera espacio en la TV en Configuración &gt; Almacenamiento y ejecuta la configuración de nuevo.</string>
+    <string name="stop_home_chooser_body">{count, plural, one {Hay otra app de pantalla de inicio instalada en la TV ({names}), así que Android preguntó qué pantalla de inicio usar y el cambio no pudo terminar. Devolvimos la propia pantalla de inicio de la TV. Desinstala esa app en la TV y ejecuta la configuración de nuevo.} other {Hay otras apps de pantalla de inicio instaladas en la TV ({names}), así que Android preguntó qué pantalla de inicio usar y el cambio no pudo terminar. Devolvimos la propia pantalla de inicio de la TV. Desinstálalas en la TV y ejecuta la configuración de nuevo.}}</string>
+    <string name="stop_home_unknown_title">La propia pantalla de inicio de la TV ha vuelto</string>
+    <string name="stop_home_unknown_body">No pudimos hacer que la nueva pantalla de inicio tomara el control en esta TV, así que devolvimos la propia de la TV. Todo lo demás que hicimos se conserva. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV, o envíanos un reporte para que podamos revisar este modelo.</string>
+    <string name="stop_home_unknown_primary">Reportar un problema</string>
+    <string name="stop_home_unknown_secondary">OK</string>
+    <string name="stop_home_user_said_no_title">La propia pantalla de inicio de la TV ha vuelto</string>
+    <string name="stop_home_user_said_no_body">Devuelta. ¿Algo salió mal o solo querías mirar primero?</string>
+    <string name="stop_home_user_said_no_primary">Intentar de nuevo</string>
+    <string name="stop_home_user_said_no_secondary">Algo se veía mal</string>
+    <string name="stop_home_timed_out_title">La propia pantalla de inicio de la TV ha vuelto</string>
+    <string name="stop_home_timed_out_body">Devolviendo la propia pantalla de inicio de la TV... Listo. Tu TV está como estaba. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV.</string>
+    <string name="stop_home_timed_out_body_off">{count, plural, one {Devolviendo la propia pantalla de inicio de la TV... Listo. Sigue desactivada # cosa y la pantalla de inicio está como estaba. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV.} other {Devolviendo la propia pantalla de inicio de la TV... Listo. Siguen desactivadas # cosas y la pantalla de inicio está como estaba. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV.}}</string>
+    <string name="stop_home_timed_out_primary">OK</string>
+    <string name="stop_home_timed_out_secondary">Intentar de nuevo</string>
+
+    <string name="stop_step_failed_title">Nos detuvimos</string>
+    <string name="stop_step_failed_body">{total, plural, other {Un paso no funcionó, así que nos detuvimos después de desactivar {done} de #. No se cambió nada más.}}</string>
+    <string name="stop_undone_title">Deshicimos lo que hicimos</string>
+    <string name="stop_undone_body">Tu TV está como estaba. Puedes ejecutar la configuración cuando quieras.</string>
+    <string name="stop_undone_primary">OK</string>
+    <string name="stop_undone_secondary">Mostrar detalles</string>
+
+    <string name="stop_connection_lost_title">La TV dejó de responder</string>
+    <string name="stop_connection_lost_body">{total, plural, one {La TV dejó de responder después de desactivar {done} de # cosa. Normalmente vuelve en unos segundos.} other {La TV dejó de responder después de desactivar {done} de # cosas. Normalmente vuelve en unos segundos.}}</string>
+    <string name="stop_connection_lost_reconnecting">Reconectando...</string>
+    <string name="stop_connection_lost_back">Ya volvió. ¿Continuamos?</string>
+    <string name="stop_connection_lost_primary">Continuar con el resto</string>
+    <string name="stop_connection_lost_secondary">Detenerse aquí</string>
+    <string name="stop_connection_lost_tertiary">Deshacer lo que hicimos</string>
+    <string name="stop_connection_lost_suspect">Volvimos a activar \"{name}\", parece que lleva el Wi-Fi en esta TV. Continuamos sin desactivarla.</string>
+    <string name="stop_connection_lost_gone_body">La TV sigue sin responder. Revisa que esté encendida y en el mismo Wi-Fi que este teléfono.</string>
+    <string name="stop_connection_lost_keep_trying">Seguir intentando</string>
+
+    <string name="stop_resume_title">Estábamos en medio de configurar {tv}</string>
+    <string name="stop_resume_body">{total, plural, one {{done} de # cosa está desactivada; la pantalla de inicio aún no se ha cambiado. ¿Continuamos?} other {{done} de # cosas están desactivadas; la pantalla de inicio aún no se ha cambiado. ¿Continuamos?}}</string>
+    <string name="stop_resume_primary">Continuar</string>
+    <string name="stop_resume_secondary">Deshacer lo que hicimos</string>
+    <string name="stop_resume_tertiary">Dejarlo así</string>
+    <string name="stop_resume_home_title">Devolvimos la propia pantalla de inicio de la TV</string>
+    <string name="stop_resume_home_body">Devolvimos la propia pantalla de inicio de la TV por seguridad. ¿Probamos el cambio de nuevo?</string>
+    <string name="stop_resume_home_primary">Probar el cambio de nuevo</string>
+    <string name="stop_resume_home_secondary">Dejarlo así</string>
+    <string name="stop_resume_change_title">Estábamos en medio de un cambio en {tv}</string>
+    <string name="stop_resume_change_body">Se detuvo antes de terminar. ¿Continuamos con el resto o deshacemos lo que hicimos?</string>
+    <string name="stop_reconnect_home_body">Reconéctate a la TV para devolver su propia pantalla de inicio. Lo haremos en cuanto {tv} responda.</string>
+
+    <string name="stop_install_failed_title">No se pudo instalar la nueva pantalla de inicio</string>
+    <string name="stop_install_failed_body">La TV se quedó sin espacio: {free, plural, other {# MB}} libres, {needed, plural, other {# MB}} necesarios. Limpiamos cachés y lo intentamos de nuevo. Aún no. La limpieza está hecha; para probar la pantalla de inicio más tarde, libera espacio en Configuración &gt; Almacenamiento y ejecuta la configuración de nuevo.</string>
+    <string name="stop_install_failed_generic_body">La TV no aceptó la nueva pantalla de inicio. La limpieza está hecha; puedes ejecutar la configuración de nuevo más tarde para probar la pantalla de inicio una vez más.</string>
+    <string name="stop_install_failed_primary">OK</string>
+    <string name="stop_install_failed_secondary">Mostrar detalles</string>
+
+    <string name="stop_not_back_title">La TV no ha vuelto</string>
+    <string name="stop_not_back_body">Si la TV se quedó en su logo: mantén presionado el botón de encendido de la propia TV (no el del control remoto) durante 10 segundos y luego enciéndela de nuevo. Si muestra una pantalla que dice \"Can\'t load Android system\" (No se puede cargar el sistema Android), elige Try again (Intentar de nuevo). No elijas restablecimiento de fábrica; no hace falta.</string>
+    <string name="stop_not_back_auto">En cuanto la TV vuelva a estar en el Wi-Fi nos reconectaremos y devolveremos automáticamente la propia pantalla de inicio de la TV, para que puedas decidir con calma qué hacer.</string>
+    <string name="stop_not_back_primary">Ya se encendió</string>
+    <string name="stop_not_back_secondary">Ayúdame</string>
+
+    <string name="done_title">Tu TV está lista</string>
+    <string name="done_title_kept">Limpieza terminada</string>
+    <string name="done_title_nothing">No se cambió nada</string>
+    <string name="done_body_nothing">No quedaba nada por desactivar, así que tu TV está tal como estaba.</string>
+    <string name="done_body_nothing_kept">Todo lo que intentamos desactivar siguió activado, así que tu TV está tal como estaba.</string>
+    <string name="done_body_nothing_stopped">La configuración se detuvo antes de cambiar algo, así que tu TV está tal como estaba.</string>
+    <string name="done_body_nothing_unknown">No estábamos seguros de nada en esta TV, así que está tal como estaba. Ayuda a agregar esta TV y una versión posterior podrá hacer más.</string>
+    <string name="done_hero_cd">Una pantalla de inicio limpia con una marca de verificación de cristal</string>
+    <string name="done_body">{count, plural, =0 {Nueva pantalla de inicio activada. Todo se puede volver a poner.} one {# cosa desactivada. Nueva pantalla de inicio activada. Todo se puede volver a poner.} other {# cosas desactivadas. Nueva pantalla de inicio activada. Todo se puede volver a poner.}}</string>
+    <string name="done_body_helper">{count, plural, =0 {El botón Inicio abre la nueva pantalla de inicio. La propia de la TV sigue activa, así que la transmisión sigue funcionando. Todo se puede volver a poner.} one {# cosa desactivada. El botón Inicio abre la nueva pantalla de inicio. La propia de la TV sigue activa, así que la transmisión sigue funcionando. Todo se puede volver a poner.} other {# cosas desactivadas. El botón Inicio abre la nueva pantalla de inicio. La propia de la TV sigue activa, así que la transmisión sigue funcionando. Todo se puede volver a poner.}}</string>
+    <string name="done_body_no_home">{count, plural, one {# cosa desactivada. Todo se puede volver a poner.} other {# cosas desactivadas. Todo se puede volver a poner.}}</string>
+    <string name="done_body_home_kept">{count, plural, =0 {La TV conserva su propia pantalla de inicio, así que se verá igual. Todo se puede volver a poner.} one {# cosa desactivada. La TV conserva su propia pantalla de inicio, así que se verá igual. Todo se puede volver a poner.} other {# cosas desactivadas. La TV conserva su propia pantalla de inicio, así que se verá igual. Todo se puede volver a poner.}}</string>
+    <string name="done_body_partial">{total, plural, other {{done} de # desactivadas; la pantalla de inicio no cambió. Todo se puede volver a poner.}}</string>
+    <string name="done_body_partial_home_on">{total, plural, other {{done} de # desactivadas. Nueva pantalla de inicio activada. Todo se puede volver a poner.}}</string>
+    <string name="done_home_kept_timed_out">La propia pantalla de inicio de la TV ha vuelto: se acabó el tiempo de la comprobación en la TV. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV.</string>
+    <string name="done_home_kept_said_no">La propia pantalla de inicio de la TV ha vuelto: dijiste que la nueva no se veía bien. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV.</string>
+    <string name="done_home_kept">La propia pantalla de inicio de la TV ha vuelto: la nueva no tomó el control. Para intentarlo de nuevo más tarde, abre Pantalla de inicio para esta TV.</string>
+    <string name="done_look_failed">Tu apariencia no llegó a la TV. Envíala de nuevo desde Pantalla de inicio.</string>
+    <string name="done_restore_saved">Punto de restauración guardado en este teléfono ({date})</string>
+    <string name="done_restore_earlier">Punto de restauración en este teléfono (del {date})</string>
+    <string name="done_debug_note">La depuración en la TV se desactiva cuando tocas Finalizar. La próxima vez, vuelve a activarla con el control remoto.</string>
+    <string name="done_debug_kept">La depuración en la TV se queda activada, como elegiste</string>
+    <string name="done_skipped">{name} no se pudo desactivar; es inofensiva.</string>
+    <string name="kept_tv_input">{name}. Se conserva: maneja las entradas HDMI y de sintonizador de la TV.</string>
+    <string name="done_skipped_many">{count, plural, one {# cosa no se pudo desactivar; es inofensiva.} other {# cosas no se pudieron desactivar; son inofensivas.}}</string>
+    <string name="done_mibox_usb">Tu puerto USB vuelve a tener corriente.</string>
+    <string name="done_add_card_title">Agregar una tarjeta a la pantalla de inicio</string>
+    <string name="done_add_card_body">Opcional. Puedes agregar tarjetas más tarde en Tarjetas y módulos.</string>
+    <string name="done_note_title">Guardar una nota de restauración para la familia</string>
+    <string name="done_finish">Finalizar</string>
+    <string name="done_finishing">Desactivando la depuración...</string>
+    <string name="done_finished">Desactivando la depuración... listo.</string>
+
+    <string name="restart_card_title">Reinicia la TV para comprobar que todo se mantiene</string>
+    <string name="restart_card_recommended">2 minutos, recomendado</string>
+    <string name="restart_card_optional">Opcional</string>
+    <string name="restart_button">Reiniciar</string>
+    <string name="restart_getting_ready">{seconds, plural, other {Preparando... # s}}</string>
+    <string name="restart_intro">Reiniciando la TV. Normalmente tarda cerca de un minuto. Estamos pendientes.</string>
+    <string name="restart_progress_off">TV apagada...</string>
+    <string name="restart_progress_starting">Iniciando...</string>
+    <string name="restart_progress_found">La encontramos a las {time}...</string>
+    <string name="restart_progress_home">La pantalla de inicio es la nueva.</string>
+    <string name="restart_progress_home_helper">El botón Inicio abre la nueva pantalla de inicio.</string>
+    <string name="restart_progress_home_own">La pantalla de inicio es la propia de la TV, como antes.</string>
+    <string name="restart_progress_good">Todo bien.</string>
+    <string name="restart_progress_held">La nueva pantalla de inicio se mantuvo tras el reinicio.</string>
+    <string name="restart_progress_failed">La propia pantalla de inicio de la TV volvió después del reinicio.</string>
+    <string name="done_tell_us">Cuéntanos que funcionó</string>
+    <string name="done_tell_us_note">Cuenta para este modelo de TV. Ves lo que se envía primero y no se envía nada hasta que lo publiques en GitHub.</string>
+    <string name="done_restart_report_note">Cuéntanos para que podamos revisar este modelo de TV. El reporte dice lo que contó la app.</string>
+    <string name="done_tv_now_title">Así está tu TV ahora</string>
+    <string name="done_tv_now_cd">Lo que muestra la TV ahora</string>
+    <string name="done_tv_now_again">¿No está bien? Envíalo de nuevo</string>
+    <string name="restart_came_back">{count, plural, one {# cosa volvió a activarse tras el reinicio; se desactivó de nuevo.} other {# cosas volvieron a activarse tras el reinicio; se desactivaron de nuevo.}}</string>
+    <string name="restart_slow">Está tardando más de lo normal. Algunas TV tardan en volver a conectarse al Wi-Fi. Si la TV muestra su logo y nada más, espera otros dos minutos.</string>
+
+    <string name="confirm_stop_title">¿Detener ahora?</string>
+    <string name="confirm_stop_body">Nos detenemos aquí y devolvemos lo que hemos cambiado hasta ahora. Tu TV está a salvo.</string>
+    <string name="confirm_stop_button">Detener y deshacer</string>
+    <string name="confirm_keep_going">Seguir</string>
+    <string name="confirm_stop_here_title">¿Detenerse aquí?</string>
+    <string name="confirm_stop_here_body">Conservamos lo que ya está hecho y no cambiamos nada más. Tu TV está a salvo.</string>
+    <string name="confirm_stop_here_button">Detenerse aquí</string>
+    <string name="confirm_undo_title">¿Deshacer los cambios en la TV?</string>
+    <string name="confirm_undo_body">Devolvemos todo lo que hizo este cambio, así que la TV queda como estaba antes. No se elimina nada.</string>
+    <string name="confirm_undo_button">Deshacer los cambios</string>
+
+    <string name="candidate_overline">Versión de prueba</string>
+    <string name="candidate_title">La lista de esta TV es nueva</string>
+    <string name="candidate_body">Hicimos una lista para esta TV a partir de reportes del mismo modelo, pero nadie la ha probado todavía. Lo que desactiva aparece en el plan como siempre y puedes volver a poner todo desde Punto de restauración.</string>
+    <string name="candidate_ask_issue">Si la pruebas, cuéntanos en el issue {issue} cómo te fue después de unos días:</string>
+    <string name="candidate_ask">Si la pruebas, cuéntanos con Reportar un problema cómo te fue después de unos días:</string>
+    <string name="candidate_check_wifi">Wi-Fi después de un reinicio</string>
+    <string name="candidate_check_remote">Todos los botones del control remoto, también Entrada y voz</string>
+    <string name="candidate_check_hdmi">Cada entrada HDMI</string>
+    <string name="candidate_check_live_tv">TV en vivo</string>
+    <string name="candidate_check_casting">Transmitir desde un teléfono</string>
+    <string name="candidate_try">Probar la lista de prueba</string>
+    <string name="candidate_careful">Seguir con cuidado, como en la 0.3.4</string>
+    <string name="candidate_careful_note">Con cuidado significa solo lo que sabemos con seguridad para las TV de esta marca, igual que en la versión 0.3.4.</string>
+
+    <string name="helper_group">Botón Inicio</string>
+    <string name="helper_row">Ayudante del botón Inicio</string>
+    <string name="helper_row_note">La propia pantalla de inicio de la TV sigue activa; el botón Inicio abre la nueva</string>
+    <string name="helper_row_on">Activado: el botón Inicio abre la nueva pantalla de inicio y la propia de la TV sigue activa</string>
+    <string name="helper_consent_title">Ayudante del botón Inicio</string>
+    <string name="helper_consent_keep">La propia pantalla de inicio de la TV sigue activa; el botón Inicio abre la nueva. Su asistente de configuración también sigue activo, así que no se tocan la transmisión ni tu Wi-Fi. Un pequeño ayudante dentro de la nueva pantalla de inicio vigila la pantalla de inicio de la TV y abre la nueva en su lugar.</string>
+    <string name="helper_consent_sees">El ayudante es un servicio de accesibilidad de Android. Android dirá que puede ver tu pantalla y los botones que presionas. Este solo le pide a Android qué app está abierta, no lo que hay en pantalla ni tus pulsaciones de botones. No tiene acceso a internet. Es parte de la pantalla de inicio de código abierto de Gathin (github.com/Gathin23/cleanyourtv), la misma app que instala esta app.</string>
+    <string name="helper_consent_changes">Qué cambia: puede que veas la propia pantalla de inicio de la TV por un momento antes de la nueva. Si la TV o una app de limpieza fuerza la detención de la pantalla de inicio, el ayudante se apaga hasta que lo vuelvas a activar aquí.</string>
+    <string name="helper_consent_off">Puedes desactivarlo cuando quieras: aquí, con Deshacer, o en la TV en Configuración &gt; Accesibilidad &gt; Home button.</string>
+    <string name="helper_consent_yes">Activar el ayudante</string>
+    <string name="helper_consent_no">Ahora no</string>
+</resources>
