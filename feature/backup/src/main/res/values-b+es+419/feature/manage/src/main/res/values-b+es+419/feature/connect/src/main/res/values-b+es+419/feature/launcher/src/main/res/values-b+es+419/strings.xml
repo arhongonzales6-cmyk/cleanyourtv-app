@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">Atrás</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_done">Listo</string>
+    <string name="action_undo">Deshacer</string>
+
+    <string name="gate_title">Confirma que eres tú</string>
+    <string name="gate_subtitle">Antes de cambiar algo en {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">No pudimos confirmar que eres tú, así que no se cambió nada.</string>
+
+    <string name="home_title">Pantalla de inicio</string>
+    <string name="home_row_dock">Dock</string>
+    <string name="home_row_dock_rows">{names}, más {count, plural, one {# app} other {# apps}} debajo</string>
+    <string name="home_row_look">Apariencia</string>
+    <string name="home_tcl_remote_keys">En Google TV de TCL, los botones de Configuración (engranaje), Netflix y YouTube del control remoto dejan de funcionar con la nueva pantalla de inicio. Para recuperarlos, elige Usar la pantalla de inicio propia de la TV.</string>
+    <string name="home_google_tv_settings_key">En Google TV, el botón de Configuración (engranaje) del control remoto abre el panel de ajustes propio de Google TV, que en muchas TV también tiene los ajustes de imagen y sonido de la entrada que estás viendo. Con la nueva pantalla de inicio puede dejar de funcionar. Para recuperarlo, elige Usar la pantalla de inicio propia de la TV.</string>
+    <string name="home_row_stock">Usar la pantalla de inicio propia de la TV</string>
+    <string name="home_row_stock_note">Devuelve la pantalla de inicio propia de la TV. La nuestra se queda instalada, así que puedes volver a cambiar.</string>
+    <string name="home_drift_banner">Los ajustes de la pantalla de inicio en la TV cambiaron desde que los configuraste.</string>
+    <string name="home_drift_restore">Enviar los míos de nuevo</string>
+    <string name="home_applying">Actualizando la pantalla de inicio en la TV...</string>
+    <string name="home_snackbar_done">Listo.</string>
+
+    <string name="home_not_on_tv_lead">{tv} conserva su propia pantalla de inicio. El dock y la apariencia pertenecen a la nueva pantalla de inicio, y no está en esta TV.</string>
+    <string name="home_not_on_tv_refuses">Las TV {brand} solo permiten su propia pantalla de inicio, así que la configuración no agregó la nuestra. La limpieza funciona sin ella.</string>
+    <string name="home_not_on_tv_old_android">La nueva pantalla de inicio necesita Android 8 o posterior, así que la configuración no la agregó. La limpieza funciona sin ella.</string>
+    <string name="home_not_on_tv_unknown_home">No conocemos la propia pantalla de inicio de esta TV lo bastante bien como para cambiarla con seguridad, así que la configuración la dejó como estaba.</string>
+    <string name="home_not_on_tv_wizard_wifi">El Wi-Fi de esta TV fue guardado por su asistente de configuración. La nueva pantalla de inicio necesita el asistente desactivado, lo que haría olvidar el Wi-Fi, y si el asistente se deja activo la TV puede bloquearse. Por eso la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_wizard_wifi_unlisted">El Wi-Fi de esta TV fue guardado por su asistente de configuración y todavía no conocemos esta TV lo bastante bien como para desactivar el asistente con seguridad. Con el asistente activo, una nueva pantalla de inicio puede bloquear la TV, así que la configuración la dejó como estaba.</string>
+    <string name="home_not_on_tv_wizard_wifi_unknown">No pudimos comprobar quién guardó el Wi-Fi de esta TV. La nueva pantalla de inicio necesita el asistente de configuración desactivado, lo que podría hacer olvidar el Wi-Fi, así que la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_casting">En este dispositivo de Google la nueva pantalla de inicio necesita el asistente de configuración desactivado, y entonces la transmisión desde teléfonos deja de funcionar después de cada reinicio. Por eso la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_boot_loop">En esta familia de TV el asistente de configuración vuelve en cada reinicio, y con la propia pantalla de inicio de la TV desactivada la TV puede fallar al iniciar. Por eso la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_remote_buttons">En esta TV los botones de apps del control remoto solo funcionan a través de su propia pantalla de inicio, así que la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_wizard_stays_on">No conocemos esta TV lo bastante bien como para desactivar su asistente de configuración, y con el asistente activo y la propia pantalla de inicio de la TV desactivada, la TV puede bloquearse. Por eso la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_home_changed">La pantalla de inicio de esta TV ya fue cambiada, por otra app o por un cambio anterior, así que la configuración la dejó como está y no agregó la nuestra. La limpieza funciona sin ella.</string>
+    <string name="home_not_on_tv_earlier">La configuración dejó la pantalla de inicio como estaba la última vez que se ejecutó, pero esta app ha cambiado desde entonces y ahora puede agregar la nueva pantalla de inicio.</string>
+    <string name="home_not_on_tv_other_home">Hay otra app de pantalla de inicio configurada en esta TV, así que la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_next_other_home">Para usar la nueva, quita esa app y ejecuta la configuración de nuevo. O cuéntanoslo con Reportar un problema.</string>
+    <string name="home_not_on_tv_vendor_home">En esta TV un servicio del sistema también responde al botón Inicio. Una TV así falló al arrancar después de cambiar su pantalla de inicio, así que la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_patchwall_feeds">PatchWall está activado mientras Mi TV+ o su contenido web está desactivado. Una TV así falló al arrancar después de cambiar su pantalla de inicio, así que la configuración dejó la pantalla de inicio como estaba.</string>
+    <string name="home_not_on_tv_next_patchwall_feeds">Para usar la nueva, ejecuta la configuración de nuevo y desactiva PatchWall en Personalizar.</string>
+    <string name="home_not_on_tv_none">La nueva pantalla de inicio no está instalada en esta TV por ahora.</string>
+    <string name="home_not_on_tv_next_wifi">Para cambiar esto, olvida todas las redes Wi-Fi guardadas en la TV y luego conéctala de nuevo a la tuya. Un cable por sí solo no lo cambia. Después ejecuta la configuración de nuevo.</string>
+    <string name="home_not_on_tv_next_check">Ejecutar la configuración de nuevo lo comprueba una vez más.</string>
+    <string name="home_not_on_tv_next_home_changed">Si quieres la nueva pantalla de inicio, vuelve a poner la propia pantalla de inicio de la TV como Inicio en los ajustes de la TV y luego ejecuta la configuración de nuevo.</string>
+    <string name="home_not_on_tv_next_setup">Ejecuta la configuración de nuevo para agregarla.</string>
+    <string name="home_not_on_tv_next_list">Lo que cambiaría esto es una lista hecha para esta TV. Ayudar a agregar esta TV nos envía su reporte; hacemos la lista a partir de reportes como el tuyo y publicamos en tu issue cuando haya una para probar.</string>
+    <string name="home_run_setup_again">Ejecutar la configuración de nuevo</string>
+    <string name="home_help_add_tv">Ayudar a agregar esta TV</string>
+    <string name="home_report">Reportar un problema</string>
+    <string name="home_tv_now_title">Así está tu TV ahora</string>
+    <string name="home_tv_now_cd">Lo que muestra la TV ahora</string>
+    <string name="home_tv_now_again">¿No está bien? Envíalo de nuevo</string>
+    <string name="home_installed_lead">La nueva pantalla de inicio está instalada pero no se está usando. La propia pantalla de inicio de la TV está a cargo.</string>
+    <string name="home_installed_body">Probar el cambio de nuevo ejecuta la configuración una vez más y revisa la pantalla de inicio contigo en la TV.</string>
+    <string name="home_installed_rows_note">Se muestra cuando la nueva pantalla de inicio está en uso.</string>
+    <string name="home_try_switch_again">Probar el cambio de nuevo</string>
+    <string name="home_by_design">Esto es a propósito, no una falla: la configuración lo decidió a partir de cómo es la TV. Lo que lo cambiaría está arriba. Si la TV cambió desde entonces, Reportar un problema igual nos llega.</string>
+    <string name="home_tv_list">Ver qué TV reciben la nueva pantalla de inicio</string>
+    <string name="home_report_sent">Enviaste el reporte de esta TV el {date}. Publicaremos en tu issue cuando haya novedades. Puedes enviarlo de nuevo.</string>
+    <string name="home_tv_changes_note">Los ajustes cambiados en la propia TV se reemplazan cuando envías desde aquí.</string>
+    <string name="home_row_look_summary_picture">{style} con {picture}</string>
+    <string name="home_row_look_summary_photo">{style} con tu foto</string>
+    <string name="home_row_look_summary_none">{style}, sin imagen</string>
+    <string name="home_row_look_columns">{count, plural, one {# app por fila} other {# apps por fila}}</string>
+    <string name="home_row_look_sending">Enviando...</string>
+    <string name="home_look_failed">La apariencia no llegó a la TV.</string>
+    <string name="home_look_failed_open">Abrir Apariencia</string>
+
+    <string name="home_row_update">Actualizar la pantalla de inicio</string>
+    <string name="home_row_update_note">La versión {version} está lista. Tu dock y tu apariencia se quedan como están.</string>
+    <string name="home_update_preview_title">¿Actualizar la pantalla de inicio?</string>
+    <string name="home_update_preview_body">Instalaremos la versión {version} sobre la que está en la TV. El dock, la apariencia y las respuestas de las tarjetas se quedan. Si ahora es la pantalla de inicio de la TV, se reinicia una vez.</string>
+    <string name="home_update_confirm">Actualizar</string>
+    <string name="home_update_done">La pantalla de inicio está al día: versión {version}.</string>
+
+    <string name="home_stock_preview_title">¿Usar la pantalla de inicio propia de la TV?</string>
+    <string name="home_stock_preview_body">Volveremos a activar la propia pantalla de inicio de la TV y la pondremos como pantalla de inicio. La nueva pantalla de inicio se queda instalada.</string>
+    <string name="home_stock_confirm">Usar la propia de la TV</string>
+    <string name="home_stock_working">Devolviendo la propia pantalla de inicio de la TV...</string>
+    <string name="home_stock_done">La propia pantalla de inicio de la TV ha vuelto. La nuestra sigue instalada.</string>
+
+    <string name="theme_default">Predeterminado</string>
+    <string name="home_look_ended_banner">{picture} terminó. ¿Volver a poner tu imagen anterior en la TV?</string>
+    <string name="home_look_ended_restore">Volver a ponerla</string>
+
+    <string name="dock_title">Tu dock</string>
+    <string name="dock_body">Hasta {count, spellout} a lo largo de la parte inferior. Arrastra una app por sus puntos para cambiar el orden.</string>
+    <string name="dock_waiting">{count, plural, one {# app espera} other {# apps esperan}} en la cuadrícula hasta que elijas más apps por fila en Apariencia.</string>
+
+    <string name="helper_card_title">Ayudante del botón Inicio</string>
+    <string name="helper_card_on">El botón Inicio abre la nueva pantalla de inicio mediante un pequeño ayudante. La propia de la TV sigue activa, así que la transmisión sigue funcionando.</string>
+    <string name="helper_card_off_by_tv">La TV desactivó el ayudante (por un reinicio o una app de limpieza). Ejecuta la configuración de nuevo para volver a activarlo.</string>
+    <string name="helper_card_no_redirect">El ayudante está activado, pero la apariencia en la TV no nombra la pantalla de inicio de la TV, así que no hace nada. Desactívalo o ejecuta la configuración de nuevo.</string>
+    <string name="helper_card_redirect_only">La nueva pantalla de inicio está preparada para el ayudante, pero el ayudante está desactivado. Ejecuta la configuración de nuevo para volver a activarlo.</string>
+    <string name="helper_card_escape">En la TV: Configuración &gt; Accesibilidad &gt; Home button también lo desactiva.</string>
+    <string name="helper_card_apps_only">Google TV sigue ejecutándose en segundo plano. Su modo Solo apps lo calma, pero también desactiva la Búsqueda y el Asistente; puedes volver a activarlos en los ajustes de la TV.</string>
+    <string name="helper_card_switch_off">Desactivar</string>
+</resources>
