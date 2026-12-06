@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">Atrás</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Listo</string>
+    <string name="action_undo">Deshacer</string>
+
+    <string name="gate_title">Confirma que eres tú</string>
+    <string name="gate_subtitle">Antes de cambiar algo en {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">No pudimos confirmar que eres tú, así que no se cambió nada.</string>
+
+    <string name="modules_title">Tarjetas y módulos</string>
+    <string name="modules_state_shown">Visible</string>
+    <string name="modules_state_hidden">Oculta</string>
+    <string name="modules_state_over_limit">Sobre el límite</string>
+    <string name="modules_over_limit_note">La pantalla de inicio muestra hasta ocho tarjetas.</string>
+    <string name="modules_remove">Quitar de la TV</string>
+    <string name="modules_show_card">Mostrar su tarjeta</string>
+    <string name="modules_cards_off_note">Las tarjetas están desactivadas en la pantalla de inicio de esta TV. Muestra una y la TV te pide confirmar.</string>
+    <string name="modules_update">Actualizar</string>
+    <string name="modules_add">Agregar</string>
+    <string name="modules_update_available">{version} está disponible</string>
+    <string name="modules_empty">Aún no hay tarjetas. Agrega una para ponerla en la pantalla de inicio.</string>
+    <string name="modules_normal_app_note">En esta TV aparece como una app normal</string>
+    <string name="modules_remove_title">¿Quitar {name} de {tv}?</string>
+    <string name="modules_remove_body">Esto quita la app de la TV. Tu pantalla de inicio y tus otras tarjetas se quedan como están.</string>
+    <string name="modules_remove_confirm">Quitar</string>
+    <string name="modules_removed">Se quitó {name}.</string>
+    <string name="modules_state_cd">{name}: {state}</string>
+
+    <string name="modules_update_consent">{name} {version} ahora también quiere: {permissions}. ¿Permitir esta versión?</string>
+    <string name="modules_update_skip">Omitir esta versión</string>
+
+    <string name="addmodule_title">Agregar a {tv}</string>
+    <string name="addmodule_search_hint">Buscar</string>
+    <string name="addmodule_search_cd">Buscar módulos</string>
+    <string name="addmodule_open_source">Código abierto</string>
+    <string name="addmodule_size">{size, plural, other {# MB}}</string>
+    <string name="addmodule_tier_community">Comunidad</string>
+    <string name="addmodule_tier_verified">Verificado</string>
+    <string name="addmodule_tier_paused">En pausa</string>
+    <string name="addmodule_loading">Cargando la lista...</string>
+    <string name="addmodule_empty">Ningún módulo coincide con tu búsqueda.</string>
+    <string name="addmodule_refresh">Actualizar</string>
+    <string name="addmodule_footer">Todos los módulos los hacen personas de la comunidad y se revisan automáticamente.</string>
+    <string name="addmodule_footer_link">Quién hizo cada uno</string>
+    <string name="addmodule_tiers_title">Quién hizo cada uno</string>
+    <string name="addmodule_tiers_community">Comunidad: hecho por alguien ajeno a esta app y revisado automáticamente contra lo que el autor publicó.</string>
+    <string name="addmodule_tiers_verified">Verificado: una persona con nombre revisó esa versión.</string>
+    <string name="addmodule_tiers_paused">En pausa: los responsables dejaron de ofrecerlo por ahora.</string>
+
+    <string name="module_what_title">LO QUE PUEDE HACER EN LA TV</string>
+    <string name="module_who_title">QUIÉN LO HIZO</string>
+    <string name="module_runs_background">Funciona en segundo plano: {reason}</string>
+    <string name="module_no_background">Sin servicio en segundo plano</string>
+    <string name="module_perm_can_cd">{statement}. Puede hacerlo.</string>
+    <string name="module_perm_cannot_cd">{statement}. No puede hacerlo.</string>
+    <string name="module_maker">{handle} en GitHub</string>
+    <string name="module_version_line">Versión {version}, publicada el {date}</string>
+    <string name="module_checks">{count, plural, =0 {Revisado automáticamente: el archivo coincide con lo que publicó el autor y no pide permisos.} one {Revisado automáticamente: el archivo coincide con lo que publicó el autor y pide el # permiso indicado arriba y nada más.} other {Revisado automáticamente: el archivo coincide con lo que publicó el autor y pide los # permisos indicados arriba y nada más.}}</string>
+    <string name="module_not_reviewed">Revisado automáticamente. Todavía no lo revisa una persona.</string>
+    <string name="module_key_line">Clave {key}, la misma que en la TV</string>
+    <string name="module_source">Código fuente</string>
+    <string name="module_report">Reportar un problema</string>
+    <string name="module_hero_badge">Su tarjeta en tu TV</string>
+    <string name="module_add">Agregar a {tv}</string>
+    <string name="module_outside_store">Los complementos se descargan de las versiones de GitHub de sus autores, fuera de cualquier tienda de apps, y F-Droid no los compila ni los revisa.</string>
+    <string name="module_add_turns_cards_on">Al agregarlo se activan las tarjetas en la pantalla de inicio de esta TV; la TV pregunta antes de que se muestre la tarjeta.</string>
+    <string name="module_paused_reason">En pausa por los responsables: {reason}</string>
+    <string name="module_install_adding">Agregando {name}...</string>
+    <string name="module_install_downloading">{size, plural, other {Descargando (# MB)...}}</string>
+    <string name="module_install_checking">Comprobando que coincida con la copia del autor...</string>
+    <string name="module_install_installing">Instalando en la TV...</string>
+    <string name="module_install_asking">Pidiéndole a la TV que muestre su pregunta...</string>
+    <string name="module_install_failed">No se pudo instalar {name} en la TV. No se cambió nada más.</string>
+
+    <string name="cardprompt_title">Mira la TV</string>
+    <string name="cardprompt_art_keep">Mantener oculta</string>
+    <string name="cardprompt_art_cd">La TV pregunta: {name} quiere una tarjeta en tu pantalla de inicio. Clave {key}. Las opciones son Mantener oculta y Mostrar tarjeta.</string>
+    <string name="cardprompt_body">La TV lo confirma contigo para que ninguna app pueda ponerse en la pantalla de inicio sin preguntar.</string>
+    <string name="cardprompt_instruction">Elige \"Mostrar tarjeta\" con el control remoto. La clave en la TV debe decir {key}, igual que aquí.</string>
+    <string name="cardprompt_waiting">Esperando tu respuesta en la TV...</string>
+    <string name="cardprompt_later">Hazlo después: mantén presionado OK en el botón de Configuración de la TV para encontrar las tarjetas de módulos.</string>
+    <string name="cardprompt_shown">{name} está en la pantalla de inicio.</string>
+    <string name="cardprompt_hidden">{name} está instalada y oculta. Sigue apareciendo como una app normal. Puedes mostrar la tarjeta cuando quieras desde Tarjetas y módulos.</string>
+    <string name="cardprompt_signer_changed">La nueva versión de {name} está firmada con una clave distinta a la anterior. Esto es poco habitual; la TV vuelve a preguntar a propósito. Si no esperabas una actualización, elige Mantener oculta.</string>
+
+    <string name="index_failure_bad_signature">No pudimos confirmar que la lista de módulos sea auténtica, así que no la usamos. No se tocó nada en la TV.</string>
+    <string name="index_failure_unknown_key">La lista de módulos está firmada con una clave que no reconocemos, así que no la usamos. No se tocó nada en la TV.</string>
+    <string name="index_failure_revoked_key">La lista de módulos está firmada con una clave que fue retirada, así que no la usamos. No se tocó nada en la TV.</string>
+    <string name="index_failure_bad_keys_file">La lista de claves de confianza no pasó nuestras comprobaciones, así que no usamos la lista de módulos. No se tocó nada en la TV.</string>
+    <string name="index_failure_expired">La lista de módulos está desactualizada. Conéctate a internet y actualízala.</string>
+    <string name="index_failure_rollback">La lista de módulos que recibimos es más antigua que la que ya tenemos, así que conservamos la más nueva.</string>
+    <string name="index_failure_malformed">No pudimos leer la lista de módulos. Vuelve a intentarlo en un rato.</string>
+    <string name="index_stale_warning">La lista de módulos puede estar desactualizada; actualízala cuando tengas conexión</string>
+
+    <string name="fetch_failure_offline">Este teléfono no tiene conexión a internet ahora mismo. Conéctate y vuelve a intentarlo.</string>
+    <string name="fetch_failure_host_not_allowed">Esa descarga no viene de un lugar que usemos, así que nos detuvimos. No se instaló nada.</string>
+    <string name="fetch_failure_http_error">El sitio de descarga respondió con un error ({code}). Vuelve a intentarlo en un rato.</string>
+    <string name="fetch_failure_too_large">Esa descarga es más grande de lo esperado, así que nos detuvimos. No se instaló nada.</string>
+    <string name="fetch_failure_hash_mismatch">La descarga no coincide con la copia del autor, así que no la instalamos.</string>
+    <string name="fetch_failure_size_mismatch">La descarga no tiene el tamaño que dice la lista, así que nos detuvimos. No se instaló nada.</string>
+    <string name="fetch_failure_signer_mismatch">La app está firmada por alguien distinto al autor de la lista, así que no la instalamos.</string>
+    <string name="fetch_failure_try_again">Intentar de nuevo</string>
+</resources>
