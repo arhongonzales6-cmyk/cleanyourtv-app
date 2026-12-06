@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">Atrás</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_ok">OK</string>
+    <string name="action_done">Listo</string>
+
+    <string name="gate_title">Confirma que eres tú</string>
+    <string name="gate_subtitle">Antes de cambiar algo en {tv}</string>
+    <string name="gate_negative">Cancelar</string>
+    <string name="gate_failed">No pudimos confirmar que eres tú, así que no se cambió nada.</string>
+
+    <string name="restore_title">Punto de restauración</string>
+    <string name="restore_current">Guardado el {date}</string>
+    <string name="restore_none">Aún no hay un punto de restauración. Se guarda uno antes del primer cambio.</string>
+    <string name="restore_read_failed">Algo salió mal al leer el punto de restauración</string>
+    <string name="restore_row_undo">Deshacer todo</string>
+    <string name="restore_row_undo_sub">Dejar la TV como estaba el {date}</string>
+    <string name="restore_row_save">Guardar una copia</string>
+    <string name="restore_row_save_sub">Guarda un archivo zip en el lugar que elijas.</string>
+    <string name="restore_row_factory">Antes de un restablecimiento de fábrica</string>
+    <string name="restore_row_factory_sub">Vuelve a activar el asistente de configuración, para que la TV pueda iniciar bien después de un restablecimiento.</string>
+
+    <string name="restore_preview_title">Esto deja la TV como estaba el {date}:</string>
+    <string name="restore_preview_things">{count, plural, one {Volver a activar # cosa} other {Volver a activar # cosas}}</string>
+    <string name="restore_preview_home">La propia pantalla de inicio de la TV ({name}) vuelve a estar a cargo</string>
+    <string name="restore_preview_wizard">Asistente de configuración activado de nuevo</string>
+    <string name="restore_preview_helper">Ayudante del botón Inicio desactivado</string>
+    <string name="restore_preview_screensaver">El protector de pantalla con reloj vuelve al propio de la TV</string>
+    <string name="restore_preview_keyboard">El teclado vuelve al propio de la TV</string>
+    <string name="restore_launcher_title">Nueva pantalla de inicio</string>
+    <string name="restore_launcher_keep">Conservarla instalada como una app normal</string>
+    <string name="restore_launcher_remove">Quitarla de la TV</string>
+    <string name="restore_launcher_remove_note">Al quitarla también se quitan las respuestas que las tarjetas de los módulos han dado en la TV.</string>
+    <string name="restore_preview_button">Volver a poner todo</string>
+
+    <string name="restore_confirm_title">¿Volver a poner todo?</string>
+    <string name="restore_confirm_body">Los anuncios y el rastreo también vuelven. Siempre puedes ejecutar la limpieza de nuevo.</string>
+    <string name="restore_confirm_button">Volver a poner todo</string>
+
+    <string name="restore_working_title">Volviendo a poner todo</string>
+    <string name="restore_working_things">{total, plural, other {Reactivando cosas: {done} de #...}}</string>
+    <string name="restore_working_home">Devolviendo la propia pantalla de inicio de la TV...</string>
+    <string name="restore_working_wizard">Volviendo a activar el asistente de configuración...</string>
+    <string name="restore_done_title">Todo está de vuelta</string>
+    <string name="restore_done_body">Tu TV está como estaba el {date}. El punto de restauración se conserva por si cambias de opinión.</string>
+    <string name="restore_clean_again">Ejecutar la configuración de nuevo</string>
+
+    <string name="restore_factory_title">Antes de un restablecimiento de fábrica</string>
+    <string name="restore_factory_body">Un restablecimiento de fábrica devuelve el asistente de configuración de la TV, así que lo volvemos a activar ahora para que la TV pueda iniciar bien después.</string>
+    <string name="restore_factory_button">Volver a activar el asistente</string>
+    <string name="restore_factory_working">Volviendo a activar el asistente de configuración...</string>
+    <string name="restore_factory_done">El asistente de configuración está activado de nuevo. Ya puedes restablecer la TV.</string>
+
+    <string name="restore_export_saved">Se guardó una copia del punto de restauración.</string>
+    <string name="restore_export_failed">No pudimos guardar la copia. Prueba en otro lugar.</string>
+</resources>
