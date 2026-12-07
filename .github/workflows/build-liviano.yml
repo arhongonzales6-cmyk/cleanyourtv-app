@@ -1,0 +1,39 @@
+name: Compilar APK liviano
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GRADLE_OPTS: -Dorg.gradle.daemon=false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Compilar versión liviana firmada
+        env:
+          CYT_RELEASE_KEYSTORE: release.p12
+          CYT_RELEASE_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: ./gradlew :app:assembleFullRelease --console=plain
+
+      - name: Subir el APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk-liviano
+          path: app/build/outputs/apk/**/*.apk
